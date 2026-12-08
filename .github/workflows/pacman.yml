@@ -20,6 +20,7 @@ jobs:
           TOKEN: ${{ github.token }}
         run: |
           cd dist
+          sed -i -E 's/dur="[0-9]+ms"/dur="30s"/g' *.svg
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
