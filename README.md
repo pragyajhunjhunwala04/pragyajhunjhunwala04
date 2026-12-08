@@ -58,8 +58,6 @@ AI engineer in Singapore. I learn things by building them, and this is where the
 
 <img src="https://skillicons.dev/icons?i=py,js,react,flask,fastapi,postgres,aws,terraform,docker,git" height="40" alt="Python, JavaScript, React, Flask, FastAPI, Postgres, AWS, Terraform, Docker, Git">
 
-Also learning Mandarin from Duolingo and piano from YouTube. Bad at both, unbothered.
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pragyajhunjhunwala04/pragyajhunjhunwala04/output/pacman-contribution-graph-dark.svg">
   <img src="https://raw.githubusercontent.com/pragyajhunjhunwala04/pragyajhunjhunwala04/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man eating my contribution graph">
