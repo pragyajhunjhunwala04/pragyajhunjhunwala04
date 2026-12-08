@@ -3,8 +3,6 @@
 AI engineer in Singapore. I learn things by building them, and this is where they end up.
 
 <p>
-  <a href="https://YOUR-SUBSTACK.substack.com"><img src="https://img.shields.io/badge/Read-Substack-FF6719?style=flat-square" height="26" alt="Read: Substack"></a>
-  <a href="https://www.loom.com/share/YOUR-LOOM-ID"><img src="https://img.shields.io/badge/Watch-Loom-625DF5?style=flat-square" height="26" alt="Watch: Loom"></a>
   <a href="https://devpost.com/pragyajhunjhunwala"><img src="https://img.shields.io/badge/Hackathons-Devpost-003E54?style=flat-square" height="26" alt="Hackathons: Devpost"></a>
   <a href="https://www.linkedin.com/in/pragya-jhunjhunwala/"><img src="https://img.shields.io/badge/Say%20hi-LinkedIn-0A66C2?style=flat-square" height="26" alt="Say hi: LinkedIn"></a>
 </p>
